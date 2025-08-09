@@ -5,7 +5,7 @@ let nome = "Trevor";
 let xp = 7500;
 let nivel = "";
 
-// Estrutura de decisão
+// Estrutura de decisão 
 if (xp < 1000) {
     nivel = "Ferro";
 } else if (xp >= 1001 && xp <= 2000) {
